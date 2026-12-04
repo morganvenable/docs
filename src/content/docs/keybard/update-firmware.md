@@ -27,9 +27,9 @@ Everything else is under **Other versions and files**:
 
 If the card says **Your keyboard runs newer firmware than this Keybard knows**, choose **Reload Keybard** to load the latest Keybard.
 
-## Your first update is an install by hand
+## Coming from Vial or firmware before x4
 
-Updates from Keybard need firmware with the updater built in. A keyboard on older firmware gets it with one install by hand, on both halves. After that, every update comes from Keybard. See [Install firmware by hand](/firmware/update/).
+Keyboards running Vial, or Svalboard firmware older than x4, don't have the updater yet. Install the current release by hand once, on both halves. After that, every update comes from Keybard. See [Install firmware by hand](/firmware/update/).
 
 Choose **Update to x4.6.10** on the Firmware card. Keybard opens **Install x4.6.10 by hand**:
 
