@@ -632,26 +632,30 @@ Open **Pointing Devices** in the left navigation. Connect the board first: the s
 
 **Layer Timeout** can be 200, 300, 400, 500 or 800 ms, or Infinite. The default is 500 ms.
 
-### Scroll keys: Drag Scroll and Vel Scroll
+### Scroll keys
 
-The **Scroll** row in **Pointing Devices** has two keys. Hold one and use your trackball, touchpad or TrackPoint to scroll.
+The **Scroll** row in **Pointing Devices** has four keys. Use one with your trackball, touchpad or TrackPoint to scroll. Hover over a key to see its full name.
 
-| Key | While you hold it |
+| Key | What it does |
 | --- | --- |
-| **Drag Scroll** | Moving the pointer scrolls instead. Let go to point again. |
-| **Vel Scroll** (Velocity Scroll) | The pointer stays put. How far you move from where you started sets a scroll speed, and scrolling keeps going at that speed while you hold still. Move back toward the start to slow down. Let go to stop. |
+| **Scroll Toggle** | Moving the pointer scrolls instead, until you press the key again. |
+| **Scroll Hold** | Moving the pointer scrolls while you hold the key. Let go to point again. |
+| **Velocity Scroll** (**VEL SCROLL** on the key) | While you hold the key, the pointer stays put. How far you move from where you started sets a scroll speed, and scrolling keeps going at that speed while you hold still. Move back toward the start to slow down. Let go to stop. |
+| **Velocity Scroll Toggle** | Velocity Scroll that stays on until you press the key again. |
 
-![The Scroll row in the Pointing Devices picker, below Mouse Buttons, Modifiers, Sniper Keys and Boost: Drag Scroll and Vel Scroll.](../../../assets/keybard/scroll-row.webp)
+Below the row, **Saved on the keyboard** has **Left Scroll Toggle** and **Right Scroll Toggle**. Each switches one pointer between pointing and scrolling. Each press changes a setting saved on the keyboard, so keep them off the mouse layer: the keyboard ignores them there.
+
+![The Scroll row in Pointing Devices: Scroll Toggle, Scroll Hold, Vel Scroll and Vel Scroll Toggle. Below it, Saved on the keyboard: Left Scroll Toggle and Right Scroll Toggle.](../../../assets/keybard/scroll-row.webp)
 
 To put a scroll key on your layout:
 
 1. Select the position. A layer you can reach while pointing, such as the mouse layer, works well.
-2. Open **Pointing Devices** and click **Drag Scroll** or **Vel Scroll** in the **Scroll** row. Or drag the key onto the position.
+2. Open **Pointing Devices** and click **Scroll Hold** or **Velocity Scroll** in the **Scroll** row. Or drag the key onto the position.
 3. Apply the change in your update mode. Deselect, then hold the key and move the pointer.
 
 In a macro, tap dance or combo editor, click **Pointing Devices** in the left navigation to show the same keys in the picker.
 
-Neither key is on the default layout.
+**Scroll Hold** and **Velocity Scroll** aren't on the default layout.
 
 #### How Velocity Scroll feels
 
@@ -679,7 +683,7 @@ Your computer receives up to five fingers across both pads, the most a touchpad 
 
 #### Velocity Scroll on the layout
 
-While **Vel Scroll** is held, the device you are moving shows a **VEL SCROLL** pill and a live drawing:
+While **Velocity Scroll** is on, the device you are moving shows a **VEL SCROLL** pill and a live drawing:
 
 - the point where you started, with a small square for the dead zone
 - an arrow from there to your current offset, which grows with the scroll speed
@@ -687,7 +691,7 @@ While **Vel Scroll** is held, the device you are moving shows a **VEL SCROLL** p
 
 On a trackball the drawing sits over the ball. On a touchpad it is a magnified circle where your finger landed.
 
-![The right trackball with Vel Scroll held: crosshair ticks over the ball, an arrow from the center square down and to the right, and the VEL SCROLL pill.](../../../assets/keybard/velocity-scroll.webp)
+![The right trackball with Velocity Scroll held: crosshair ticks over the ball, an arrow from the center square down and to the right, and the VEL SCROLL pill.](../../../assets/keybard/velocity-scroll.webp)
 
 ### Set up pointing step by step
 
@@ -701,20 +705,19 @@ The mouse layer must stay the last layer.
 
 Don't copy a DPI number from one kind of sensor to another and expect the same speed.
 
-### Svalboard keys in Mouse Keys
+### Svalboard keys in Pointing Devices
 
 **Mouse Keys** has keyboard-driven mouse movement, wheel and button keys. These are separate from the sensor's DPI.
 
-It also has Svalboard's own keys, including:
+Svalboard's own pointing keys are in **Pointing Devices**, including:
 
 - **Left DPI +**, **Left DPI -**, **Right DPI +** and **Right DPI -**
-- **Scroll Left Toggle**, **Scroll Right Toggle**, **Scroll Toggle** and **Scroll Toggle Hold**
-- **Axis Scroll Lock**
+- the [scroll keys](/keybard/#scroll-keys)
 - **Fix Drift**: recalibrates a TrackPoint
 - **AutoMouse Toggle**: turns Auto Mouse on or off
-- **Mouse Key Timer**: steps through the same timeouts as **Layer Timeout**
+- **Mouse Key Timer** (**Layer Time** on the key): steps through the same timeouts as **Layer Timeout**
 
-The keys shown depend on the board's firmware.
+**Axis Lock**, at the top of **Pointing Devices**, keeps scrolling to one direction at a time. It has no effect on a Mac.
 
 {/* VERIFY: vLaunch2 doesn't report its pointing hardware to Keybard. Can the "Wrong pointing-device firmware" dialog below appear on vLaunch2? If not, cut this section until a stable release reports it. */}
 
