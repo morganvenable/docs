@@ -204,7 +204,7 @@ Keybard reads the value back to check it. The board keeps this default after you
 
 ![Right-clicking a layer tab, choosing Make Default Layer, and the house icon moving after the change is applied.](../../../assets/keybard/make-default-layer.webp)
 
-This needs vLaunch2 firmware or later. On older firmware the menu shows **Make Default Layer (needs newer firmware)**. A **DF** key changes the default only until the board loses power.
+A **DF** key changes the default only until the board loses power.
 
 ### Reorder layers
 
@@ -216,7 +216,7 @@ This needs vLaunch2 firmware or later. On older firmware the menu shows **Make D
 
 <Clip anim="keybard/reorder-layers" alt="Dragging the Symbols layer tab from layer 1 to layer 5, reviewing the move, and choosing Move layer." />
 
-The mouse layer must stay last. Read any warning about tri-layer targets. On vLaunch2 or later, the default layer stays the default at its new number. On older firmware or offline, the review explains moves it blocks.
+The mouse layer must stay last. Read any warning about tri-layer targets. The default layer stays the default at its new number. Offline, the review explains moves it blocks.
 
 Dragging a tab moves a layer. Dragging a preview from **Layouts** replaces a layer instead.
 
@@ -520,7 +520,7 @@ Modifiers come in left and right versions. Some views also offer **MEH** (Contro
 
 #### One-shot settings
 
-Open **Settings → General → QMK Settings...** → **One Shot Keys** while connected. On vLaunch2 and later, an unused one-shot releases after **5000** ms, and tapping it **5** times locks it on. Tap a locked one-shot again to release it.
+Open **Settings → General → QMK Settings...** → **One Shot Keys** while connected. An unused one-shot releases after **5000** ms, and tapping it **5** times locks it on. Tap a locked one-shot again to release it.
 
 1. Set **Tapping this number of times holds the key until tapped once again** to the number you want, or **0** to turn off locking.
 2. Set **Time (in ms) before the one shot key is released**, or **0** to turn off the timeout. Set both to 0 for one-shots that never time out or lock.
@@ -634,10 +634,6 @@ Open **Pointing Devices** in the left navigation. Connect the board first: the s
 
 ### Scroll keys: Drag Scroll and Vel Scroll
 
-:::note[Available from x3]
-x3 is a prerelease. Both keys are in Keybard at [next.keybard.svalboard.com](https://next.keybard.svalboard.com). **Vel Scroll** also needs [firmware](https://github.com/svalboard/qmk/releases) x3 or later on both halves. Report firmware problems as [firmware issues](https://github.com/svalboard/qmk/issues), and problems in Keybard as [Keybard issues](https://github.com/svalboard/keybard/issues).
-:::
-
 The **Scroll** row in **Pointing Devices** has two keys. Hold one and use your trackball, touchpad or TrackPoint to scroll.
 
 | Key | While you hold it |
@@ -665,15 +661,9 @@ Neither key is on the default layout.
 - Mouse buttons keep working while you hold the key. Velocity Scroll never turns on Auto Mouse.
 - On a touchpad, the board stops sending touches to your computer while you hold the key, and follows one finger per pad from where it lands. Lift the finger to stop scrolling. When you let go of the key, the pads go back to your computer once every finger is up.
 
-Keybard offers **Vel Scroll** only when the board's firmware has it. **Drag Scroll** was named **Scroll Toggle Hold** before x3; it is the same key.
-
 ### Pointing devices on the layout
 
-:::note[Available from x3]
-x3 is a prerelease. Try it in Keybard at [next.keybard.svalboard.com](https://next.keybard.svalboard.com). Touch contacts and the Velocity Scroll drawing need [firmware](https://github.com/svalboard/qmk/releases) x3 or later.
-:::
-
-From x3, Keybard draws each half's pointing device on the layout, at its true size, and it moves as you use it. A trackball rolls as you roll yours. A touchpad shows your fingers. **SNIPER** and **BOOST** pills appear while either is on.
+Keybard draws each half's pointing device on the layout, at its true size, and it moves as you use it. A trackball rolls as you roll yours. A touchpad shows your fingers. **SNIPER** and **BOOST** pills appear while either is on.
 
 ![The QWERTY Example with a touchpad drawn under the left hand and a trackball under the right, each between its finger and thumb clusters.](../../../assets/keybard/pointing-layout.webp)
 
@@ -718,7 +708,7 @@ Don't copy a DPI number from one kind of sensor to another and expect the same s
 It also has Svalboard's own keys, including:
 
 - **Left DPI +**, **Left DPI -**, **Right DPI +** and **Right DPI -**
-- **Scroll Left Toggle**, **Scroll Right Toggle**, **Scroll Toggle** and **Scroll Toggle Hold** (**Drag Scroll** from x3)
+- **Scroll Left Toggle**, **Scroll Right Toggle**, **Scroll Toggle** and **Scroll Toggle Hold**
 - **Axis Scroll Lock**
 - **Fix Drift**: recalibrates a TrackPoint
 - **AutoMouse Toggle**: turns Auto Mouse on or off
@@ -856,13 +846,13 @@ Keybard Overlay is a portable ZIP for 64-bit Windows 10 and 11. It isn't signed,
 
 ### Install it on Linux
 
-:::note[Available from x3]
-Keybard Overlay for Linux is a test build, first in the x3 prerelease. Get it from [Keybard Overlay releases](https://github.com/svalboard/keybard/releases). Report what works and what doesn't as [Keybard issues](https://github.com/svalboard/keybard/issues), and attach the report from `--diagnose`.
+:::note[Test build]
+Keybard Overlay for Linux is a test build. Get it from [Keybard Overlay releases](https://github.com/svalboard/keybard/releases). Report what works and what doesn't as [Keybard issues](https://github.com/svalboard/keybard/issues), and attach the report from `--diagnose`.
 :::
 
 You need a 64-bit x86 PC with a desktop Linux from 2021 or later, such as Ubuntu 22.04, Debian 12, Fedora 35 or Linux Mint 21 (glibc 2.34 or later), on X11 or Wayland. Use Chrome, Edge or Chromium for Keybard. Keybard Overlay brings its own Python and Qt, so there is nothing else to install, and it runs without admin rights.
 
-1. From the [latest release](https://github.com/svalboard/keybard/releases) (x3 or later), download one of the two packages, which hold the same app: `KeybardOverlay-x86_64.AppImage`, or `KeybardOverlay-Linux-x86_64.tar.gz`. Download `60-svalboard.rules` and `install-udev-rule.sh` too. Checksums are in `SHA256SUMS-Linux.txt`.
+1. From the [latest release](https://github.com/svalboard/keybard/releases), download one of the two packages, which hold the same app: `KeybardOverlay-x86_64.AppImage`, or `KeybardOverlay-Linux-x86_64.tar.gz`. Download `60-svalboard.rules` and `install-udev-rule.sh` too. Checksums are in `SHA256SUMS-Linux.txt`.
 2. Let your user read the board. This is needed once, and is the only step that needs admin rights. In the download folder, run `sudo ./install-udev-rule.sh`, then unplug the board and plug it back in. It installs the same rule as [Linux: the udev rule](/firmware/#linux-the-udev-rule).
 3. Start Keybard Overlay.
    - AppImage: run `chmod +x KeybardOverlay-x86_64.AppImage`, then `./KeybardOverlay-x86_64.AppImage`. If it reports a FUSE problem, add `--appimage-extract-and-run`, or use the `.tar.gz`.
@@ -903,11 +893,7 @@ If you have more than one Svalboard, choose yours from **Board** in the overlay'
 
 ### Several Svalboards at once
 
-:::note[Available from x3]
-x3 is a prerelease. Get Keybard Overlay x3 or later for Windows or Linux from the [latest release](https://github.com/svalboard/keybard/releases).
-:::
-
-From x3, Keybard Overlay follows every Svalboard connected to your computer and shows the one you are using: the last with a held key, pointer movement or a finger on a pad. It switches boards only after the one on show has been idle for a second, so two boards used together don't flicker.
+Keybard Overlay follows every Svalboard connected to your computer and shows the one you are using: the last with a held key, pointer movement or a finger on a pad. It switches boards only after the one on show has been idle for a second, so two boards used together don't flicker.
 
 **Board**, in the overlay's **⋯** menu and the tray icon, sets what it follows:
 
@@ -934,7 +920,7 @@ Clicks anywhere else on the overlay, keys included, go through to the window und
 
 The overlay's **⋯** menu, above its corner, and the tray icon hold its settings:
 
-- **Board**: the Svalboard to follow, or **Disconnect**. From x3, **Follow the board in use** is the default; see [Several Svalboards at once](/keybard/#several-svalboards-at-once).
+- **Board**: the Svalboard to follow, or **Disconnect**. **Follow the board in use** is the default; see [Several Svalboards at once](/keybard/#several-svalboards-at-once).
 - **Style**: Dark, Subtle, Outline only, Light or High contrast.
 - **Outline shadow**: a contrasting shadow around legends and key outlines, readable on any background. On by default.
 - **Colors…**: key fill, outline and legend colors and opacity, outline width, outline shadow, and the layer-change and held-key colors. Changes show as you make them. **Reset to default look** undoes them.
@@ -944,7 +930,7 @@ The overlay's **⋯** menu, above its corner, and the tray icon hold its setting
 - **Capital letters**: shows letter keys in capitals.
 - **Adaptive contrast** (Windows): restyles each key for the background behind it.
 - **Place at bottom** and **Reload board layout**.
-- **Pointing devices** (from x3): **Show pointing devices** draws trackballs and touchpads in the overlay. **Show sniper and boost** shows those pills, even with the devices hidden. **Left trackball** and **Right trackball** choose the ball drawn for each trackball of the board on show.
+- **Pointing devices**: **Show pointing devices** draws trackballs and touchpads in the overlay. **Show sniper and boost** shows those pills, even with the devices hidden. **Left trackball** and **Right trackball** choose the ball drawn for each trackball of the board on show.
 
 Shifted legends follow your computer's Shift and Caps Lock.
 
@@ -960,7 +946,7 @@ Keybard Overlay was called Keybard Host before. Updating from Keybard Host keeps
 
 ### Other platforms
 
-- **Linux**: from x3, a test build. See [Install it on Linux](/keybard/#install-it-on-linux).
+- **Linux**: a test build. See [Install it on Linux](/keybard/#install-it-on-linux).
 - **macOS**: the ZIP includes `start-macos.sh` for macOS 13 or later with Python 3.10 or later. It hasn't been tested on a Mac yet.
 
 ## Troubleshooting
