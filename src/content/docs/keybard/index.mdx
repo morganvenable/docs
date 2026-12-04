@@ -558,6 +558,40 @@ A leader sequence is a **Leader** key followed by keys typed one after another. 
 
 <Clip anim="keybard/leader-sequence" alt="Setting an A-then-B sequence with Macro 0 as its output, enabling it, then placing the Leader key." />
 
+Leader types a sequence's output as soon as no longer sequence could follow. It doesn't wait for the timeout. It waits only when the keys so far could still become a longer sequence. **Leader Timeout** is 1000 ms by default.
+
+Tapping Leader twice can be a sequence of its own. Set the sequence's only key to **Leader**, from **Special Keys**.
+
+Leader keys can't be combo inputs. A combo can output Leader.
+
+#### Fallback character
+
+**Leaders** → **Fallback character**.
+
+Leader types the fallback character when no sequence matches, then the keys you typed after Leader. This lets Leader take the place of a key you use often. For example, put Leader where comma was and set comma as the fallback. Leader, Space then types a comma and a space, and your sequences still work.
+
+![The Leader Sequences panel: the Leader key shows a comma inside it. Below it, Leader Timeout 1000, Per-key timing on, and Fallback character set to comma, "Typed when no sequence matches".](../../../assets/keybard/leader-fallback-panel.webp)
+
+There is no fallback until you set one. **Fallback character** is listed only when your keyboard's firmware has it. If it's missing, [update your firmware](/keybard/update-firmware/).
+
+To set it, connect your keyboard and open **Leaders**:
+
+1. Click the slot next to **Fallback character**. **Editing Leader Fallback** opens and says **Press a key or pick one**.
+2. Press the key on your keyboard, or pick it from **Standard Keys**. Shift works: Shift and comma give "&lt;". Esc cancels.
+3. In **Manual Updates**, apply your changes. Then deselect and test it in a scratch document.
+
+![Editing Leader Fallback: the fallback slot, "Press a key or pick one · Esc cancels", and the Standard Keys picker below it.](../../../assets/keybard/leader-fallback-editor.webp)
+
+The fallback is a letter, number or symbol, alone or with Shift. To remove it, hover over the slot and click its trash button.
+
+Leader keys show the fallback inside the key, on the layout and in the panel.
+
+![Part of the layout: the Leader key below K shows LEADER on its top band and a comma below it.](../../../assets/keybard/leader-fallback-key.webp)
+
+The fallback uses one of the 256 leader entries.
+
+When you import a layout saved from older firmware, an entry with no sequence comes in turned off. Your layout never gains a fallback it didn't have.
+
 ### Alternate repeat
 
 **Alt-Repeat** → edit a mapping.
@@ -760,7 +794,7 @@ Other sections:
 - **Grave Escape**: "Always send Escape" options for Alt, Control, GUI and Shift.
 - **Combo**: the time window for combos.
 - **One Shot Keys**: see [One-shot settings](/keybard/#one-shot-settings).
-- **Leader Key**: the leader timeout and per-key timing.
+- **Leader Key**: the leader timeout and per-key timing. The fallback character is in the **Leaders** panel.
 
 :::caution
 A setting on screen isn't proof the feature is in your firmware. Standard Svalboard QMK builds don't include Auto Shift, and some mouse-key settings have no effect.

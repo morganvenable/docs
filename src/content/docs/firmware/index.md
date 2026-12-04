@@ -27,7 +27,7 @@ Already in Svalboard's Vial firmware, now edited in Keybard:
 New in Svalboard QMK:
 
 - **256 entries** each for tap dances, combos, key overrides, macros, alternate-repeat keys and leader sequences.
-- **Leader sequences**: a Leader key, then up to five keys, triggers an action.
+- **Leader sequences**: a Leader key, then up to five keys, triggers an action. Leader can also type a fallback character when no sequence matches. See [Leader sequences](/keybard/#leader-sequences).
 - **Layer colors and LED brightness set from Keybard** (see [Layer lights and brightness](/keybard/#layer-lights-and-brightness)).
 - **Board identity**: each board keeps its identity and can have a name.
 - **Sniper toggle**: slow movement without holding a key.
