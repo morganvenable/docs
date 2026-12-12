@@ -53,10 +53,10 @@ A release has these files, each for every pointing module:
 
 | File | What it is |
 | --- | --- |
-| `svalboard_sval_right_x4.2.uf2` | The firmware for the right half, with the default layout. For installing by hand (see [Install firmware by hand](/firmware/update/)). |
-| `svalboard_sval_left_x4.2.uf2` | The same for the left half. |
-| `svalboard_sval_x4.2.uf2` | The same firmware for either half. Keybard installs this one. |
-| `svalboard_blank_x4.2.uf2` | The firmware with no keys assigned, for testing keys, for either half. |
+| `svalboard_sval_right_<release>.uf2` | The firmware for the right half, with the default layout. For installing by hand (see [Install firmware by hand](/firmware/update/)). |
+| `svalboard_sval_left_<release>.uf2` | The same for the left half. |
+| `svalboard_sval_<release>.uf2` | The same firmware for either half. Keybard installs this one. |
+| `svalboard_blank_<release>.uf2` | The firmware with no keys assigned, for testing keys, for either half. |
 
 The `blank` files have no keys assigned. Builders use them to test keys without typing anything.
 
