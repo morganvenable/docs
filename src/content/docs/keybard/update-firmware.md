@@ -9,13 +9,13 @@ Each release is one firmware file for both halves, `svalboard_sval_<release>.uf2
 
 ## Find the Firmware card
 
-Open **Settings** in the left navigation, then **Firmware and backups**. A dot on **Settings** means a newer release is ready, and the **Firmware** chip carries the same dot.
+Open **Settings** in the left navigation, then the **Firmware** chip. A dot on **Settings** means a newer release is ready, and the **Firmware** chip carries the same dot.
 
 The card shows the release on each half, and **plugged in** next to the half your USB cable goes to. When a newer release is ready, the card reads, for example, **x4.6.10 is available**, with **What's new in x4.6.10** to open its release notes and one button: **Update to x4.6.10**.
 
 When both halves run the newest release, the card reads **Your keyboard has the newest firmware**. When the halves run different releases, it reads **The halves run different firmware** and offers **Finish update**.
 
-<!-- SCREENSHOT: the Firmware card with both halves, "x4 is available", What's new in x4 and Update to x4. Source: Svalboard/review/x4-keybard/01-card.png -->
+<!-- SCREENSHOT: the Firmware card with both halves, "x4.6.10 is available", What's new in x4.6.10 and Update to x4.6.10. Source: Svalboard/review/x4-keybard/01-card.png -->
 
 Everything else is under **Other versions and files**:
 
@@ -43,7 +43,7 @@ Choose **Update to x4.6.10** on the Firmware card. Keybard opens **Install x4.6.
    5. Within a few seconds of the second install, the halves show a rainbow while they work, then both flash green twice, about half a minute after the drive closed.
 4. After the green flashes, choose **Connect keyboard**.
 
-<!-- SCREENSHOT: Install x4.1 by hand with the layout choice, the one file and the steps for both halves. Source: Svalboard/review/x4-keybard/09-by-hand-instructions.png (retake for x4.1) -->
+<!-- SCREENSHOT: Install x4.6.10 by hand with the layout choice, the one file and the steps for both halves. Source: Svalboard/review/x4-keybard/09-by-hand-instructions.png (retake for x4.6.10) -->
 
 On **Connect keyboard**, Keybard reads the firmware on both halves:
 
@@ -53,7 +53,7 @@ On **Connect keyboard**, Keybard reads the firmware on both halves:
 - **Neither half changed**: the steps stay, with a line saying what Keybard found.
 - **Keybard asks which half is which**: answer **Set which half is which**, then Keybard restores your layout. See [Which half is which](#which-half-is-which).
 
-<!-- SCREENSHOT: "The left half still runs x3.1.3" with the steps for the left half. Source: Svalboard/review/x4-keybard/10-by-hand-one-half.png -->
+<!-- SCREENSHOT: "The left half still runs its old firmware" with the steps for the left half. Source: Svalboard/review/x4-keybard/10-by-hand-one-half.png -->
 
 Closing the dialog loses nothing. Your layout is in Downloads and in **Backups**, and when you next connect, Keybard offers to put it back.
 
@@ -65,7 +65,7 @@ A keyboard on Vial doesn't connect to Keybard. Follow [Install firmware by hand]
 
 Keep the USB cable plugged into one half and the split cable connected. Keybard updates the other half through the split cable, then the half with USB.
 
-1. Choose **Update to x4.6.10**. Keybard reads both halves, saves your layout to Downloads and to **Backups**, and opens **Update to x4.6.10**: "Keybard updates both halves through the cable to your computer. It takes about 2 minutes."
+1. Choose **Update to x4.6.10**. Keybard reads both halves, saves your layout to Downloads and to **Backups**, and opens **Update to x4.6.10**: "Keybard updates both halves through the cable to your computer. It takes under a minute."
 2. Under **Your layout**, choose what happens afterward:
    - **Restore my layout**: Keybard restores your saved layout. This is the default.
    - **Start from the default layout**: the firmware's own default layout.
@@ -75,17 +75,17 @@ Keep the USB cable plugged into one half and the split cable connected. Keybard 
 5. Keybard shows **Updating your keyboard**, with one progress bar and what it is doing now, for example **Installing on the left half**. Keep the keyboard plugged in, keep the split cable connected, and keep Keybard open.
 6. When it finishes, Keybard shows **x4.6.10 is installed** and **Your layout is back on the keyboard**. Choose **Done**.
 
-<!-- SCREENSHOT: Update to x4: one sentence, the layout choice, Update. Source: Svalboard/review/x4-keybard/03-update-start.png -->
+<!-- SCREENSHOT: Update to x4.6.10: one sentence, the layout choice, Update. Source: Svalboard/review/x4-keybard/03-update-start.png -->
 
 <!-- SCREENSHOT: Updating your keyboard: one bar, the stage line and the time left. Source: Svalboard/review/x4-keybard/05-update-updating.png -->
 
-<!-- SCREENSHOT: x4 is installed. Source: Svalboard/review/x4-keybard/06-update-done.png -->
+<!-- SCREENSHOT: x4.6.10 is installed. Source: Svalboard/review/x4-keybard/06-update-done.png -->
 
 While Keybard copies firmware to the half without USB, don't type on that half. The lights on the halves change while they update. Leave the keyboard plugged in until Keybard says it's done.
 
 ### Update one half
 
-Open **Other versions and files**, choose **Update one half only…**, then **Left half** or **Right half**. It takes about a minute.
+Open **Other versions and files**, choose **Update one half only…**, then **Left half** or **Right half**. It takes under a minute.
 
 ### Install a firmware file
 
@@ -93,7 +93,6 @@ Open **Other versions and files** and choose **Install a firmware file…**. Pic
 
 Keybard Paranoid installs from a firmware file you choose.
 
-<!-- SCREENSHOT: the refusal of a file from before x4, with the steps by hand. Source: Svalboard/review/x4-keybard/14-per-side-file-refused.png -->
 
 ### If you reload or close Keybard
 
@@ -111,7 +110,7 @@ A closed tab doesn't pick the update back up. Open Keybard and connect again:
 
 ## Which half is which
 
-Both halves run the same firmware. Each half knows its side: from its thumb PCBA when that is wired for one side, or from the side it saved. It keeps its side through every update.
+Both halves run the same firmware. Each half saves its side and keeps it through every update.
 
 If a half doesn't know its side, or both halves claim the same side, neither half types. Keybard shows **Set which half is which** on the Firmware card, in the editor, and before an update, and asks **Which half is plugged into your computer?** Choose **Left half** or **Right half**. When Keybard can tell, the likely answer is the main button. Your answer sets the sides, and each half restarts.
 
@@ -127,13 +126,12 @@ After an update, Keybard reads both sides again:
 
 Keybard never sets a side without your answer.
 
-A thumb PCBA wired for one side makes that half that side. If you answer the other side, Keybard explains which thumb PCBA the half has. If that half really is the other side, it has the wrong thumb PCBA: open a ticket in #customer-service on the [Svalboard Discord](https://www.svalboard.com/discord).
 
 ## Confirm on your keyboard
 
 Firmware only changes when someone at the keyboard says so. Keybard shows **Confirm on your keyboard** when the keyboard is waiting for you, once per update.
 
-On the half with USB, press **Index South** and **Middle South** together and hold them for a second. Keybard shows the two keys on a picture of that half, labeled with what they type on your first layer.
+On the half with USB, press **Index South** and **Middle South** together and hold them for a second. Keybard lights the two keys on a picture of that half.
 
 | Half with USB | Keys to press | On the default layout |
 | --- | --- | --- |
@@ -142,7 +140,7 @@ On the half with USB, press **Index South** and **Middle South** together and ho
 
 The light on that half blinks blue while it waits, and flashes white when it's done. You have 30 seconds, and Keybard counts them down. The two keys don't type while the keyboard waits for them.
 
-<!-- SCREENSHOT: Confirm on your keyboard: the picture of the right half, "press M and , together and hold them for a second", and the countdown. Source: Svalboard/review/x4-keybard/04-update-confirm.png -->
+<!-- SCREENSHOT: Confirm on your keyboard: the picture of the right half with the two keys lit, "press the south keys of your index and middle fingers, lit above, together and hold them for a second", and the countdown. Source: Svalboard/review/x4-keybard/04-update-confirm.png -->
 
 If the keys aren't pressed in time, Keybard shows **The keys weren't pressed in time**. Nothing was changed. Choose **Try again**.
 
@@ -200,14 +198,14 @@ A **warning** is a choice for you to make, and the button reads **Update anyway*
 
 - **This file has no trackball driver.** Pointing stops working on that half.
 - **The left half isn't answering.** Check the split cable, or update the right half on its own: the button reads **Update the right half**.
-- **x4.6.9 is older than x4.6.10.** Settings added since x4.6.9 won't come back.
+- **x4.6.9 is older than x4.6.10.** Parts of your layout added since x4.6.9 won't come back.
 - **Keybard can't check where this file came from.** Install it only if you trust where you got it.
 - **This Keybard may not be able to edit this firmware.** You can still install it. Reload Keybard afterward to get a newer one.
 - **This file has an older updater.** Afterward, Keybard can't update this keyboard, and later firmware installs by hand.
-- **This file has a newer updater than this Keybard knows.** Reload Keybard to get a newer one before the next update.
+- **This file has a newer updater than this Keybard knows.** Afterward, reload Keybard to get a newer one before the next update.
 - **Keybard couldn't save your layout.** The keyboard starts from the default layout afterward. Choose **Save it yourself first** to save it as a file.
 
-<!-- SCREENSHOT: a warning, "v3 is older than x4.", with Update anyway. Source: Svalboard/review/x4-keybard/07-update-warning.png -->
+<!-- SCREENSHOT: a warning, "x4.6.9 is older than x4.6.10.", with Update anyway. Source: Svalboard/review/x4-keybard/07-update-warning.png -->
 
 A **refusal** stops the install, and nothing changes on the keyboard. Keybard refuses a file that fails its integrity check, and a file a half can't take:
 

@@ -78,11 +78,9 @@ An example or a loaded file is an offline draft. Keybard writes nothing to a key
 
 ### Which firmware is on the board
 
-Open **About** in the left navigation. Under **Keyboard firmware** it shows the connected board's **Release**, its **Build**, and the protocol and keycode versions. When newer firmware is available, About says so and links to it.
+Open **Settings** in the left navigation, then the **Firmware** chip. The Firmware card shows the release on each half and says when a newer one is ready. See [Update your firmware from Keybard](/keybard/update-firmware/).
 
-The firmware doesn't report its release by name. Keybard works it out from the features the board reports, so it may show a release followed by "or later".
-
-If a half's firmware doesn't match the pointing device attached to it, Keybard warns you when you connect. See [Pointing devices](/keybard/#wrong-pointing-device-firmware).
+If a half's pointing device didn't start, Keybard tells you when you connect. See [Pointing device not picked up](/keybard/#pointing-device-not-picked-up).
 
 ## Make your first change
 
@@ -719,17 +717,9 @@ Svalboard's own pointing keys are in **Pointing Devices**, including:
 
 **Axis Lock**, at the top of **Pointing Devices**, keeps scrolling to one direction at a time. It has no effect on a Mac.
 
-{/* VERIFY: vLaunch2 doesn't report its pointing hardware to Keybard. Can the "Wrong pointing-device firmware" dialog below appear on vLaunch2? If not, cut this section until a stable release reports it. */}
+### Pointing device not picked up
 
-### Wrong pointing-device firmware
-
-Each half's firmware is built for one kind of pointing device, or for none. When you connect, Keybard checks this. If a half doesn't match, it shows **Wrong pointing-device firmware**. The dialog says which half is wrong, which device is attached, and the exact `.uf2` file that fixes it.
-
-To fix it, download that file from the latest Svalboard firmware release and flash it to that half. See [Flashing firmware](/firmware/#flashing-firmware). Export a `.svil` first: flashing resets the board's settings.
-
-The dialog can also say a half has no pointing device answering. If that half has one, check its cable. If it has none, flash the file the dialog names.
-
-If the dialog says **Pointing device not picked up**, the firmware is right but the device didn't start. Check its cable, then unplug that half and plug it back in.
+The firmware works with every pointing device. When you connect, Keybard checks that each half's device started. If one didn't, Keybard shows **Pointing device not picked up** and names the half and the device. Check its cable, then unplug that half and plug it back in.
 
 The warning shows once per connection. Choose **OK** to close it.
 
