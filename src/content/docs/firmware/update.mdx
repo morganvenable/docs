@@ -1,22 +1,22 @@
 ---
 title: Install firmware by hand
-description: Update the firmware manually by putting each hand in bootloader mode and copying its left or right firmware file to it.
+description: Update the firmware manually by putting each half in bootloader mode and copying the same firmware file to it.
 ---
 
 import CadFigure from '../../../components/CadFigure.astro';
 
-{/* VERIFY before merge: the lights while installing the left and right files by hand (no relay) have not been checked on hardware yet. */}
+{/* VERIFY before merge: the rainbow and green flashes after an install by hand (no relay) have not been checked on hardware yet. */}
 
-Keybard updates your firmware over USB (see [Update your firmware from Keybard](/keybard/update-firmware/)). Install by hand when your keyboard runs Vial or Svalboard firmware older than x4, or when a half won't start. You put each half in bootloader mode and copy its left or right firmware file to it.
+Keybard updates your firmware over USB (see [Update your firmware from Keybard](/keybard/update-firmware/)). Install by hand when your keyboard runs Vial or Svalboard firmware older than x4, or when a half won't start. You put each half in bootloader mode and copy the same firmware file to it.
 
 ## Before you start
 
 1. **Save your layout.**
    - Open [keybard.svalboard.com](https://keybard.svalboard.com) in Chrome or Edge and choose **Connect Keyboard**. If Keybard shows your layout, choose **Export Layout** and keep the `.svil` file.
    - If Keybard shows **Update your Svalboard's firmware** and says the board runs Vial, open Vial instead and choose **File → Save current layout**. Write down your DPI, scrolling, automouse and layer colors too: a `.vil` doesn't hold them (see [What a .vil doesn't hold](/firmware/#what-a-vil-doesnt-hold)).
-2. **Download two files** from the newest [Svalboard QMK release](https://github.com/svalboard/qmk/releases): `svalboard_sval_right_<release>.uf2` for the right half and `svalboard_sval_left_<release>.uf2` for the left half. They work with every pointing module.
+2. **Download one file** from the newest [Svalboard QMK release](https://github.com/svalboard/qmk/releases): `svalboard_sval_<release>.uf2`. It is for both halves and works with every pointing module.
 
-You must install the Left and Right firmware on the correct halves.
+You copy the same file onto each half. Either half can go first. Doing your usual half last leaves the cable where you want it.
 
 ## Update the right half
 
@@ -25,7 +25,7 @@ Plug the computer into the right half's **U** port. Keep the split cable between
 <CadFigure name="cad-cables-right-master" alt="Correct, marked with a green check: both halves from above. A cable runs from the right half's U port to the computer. The split cable arches between the two halves' S ports." caption="Updating the right half: its U port to the computer, the split cable between the S ports." />
 
 1. Press the right half's **RESET** button twice within 0.6 seconds. A drive named **RPI-RP2** opens on your computer.
-2. Drag `svalboard_sval_right_<release>.uf2` onto the drive. The drive closes and the half restarts. This is normal.
+2. Drag `svalboard_sval_<release>.uf2` onto the drive. The half restarts and the drive closes. This is normal.
 
 The two halves may not work together yet. That's expected until both are done.
 
@@ -36,12 +36,15 @@ Move the computer cable to the left half's **U** port. Keep the split cable betw
 <CadFigure name="cad-cables-left-master" alt="Correct, marked with a green check: both halves from above. A cable runs from the left half's U port to the computer. The split cable arches from the left half's S port, over that cable, to the right half's S port." caption="Updating the left half: its U port to the computer, the split cable between the S ports." />
 
 1. Press the left half's **RESET** button twice within 0.6 seconds. A drive named **RPI-RP2** opens.
-2. Drag `svalboard_sval_left_<release>.uf2` onto the drive. The drive closes and the half restarts.
+2. Drag the same file, `svalboard_sval_<release>.uf2`, onto the drive. The half restarts and the drive closes.
+
+The halves show a rainbow while they work. About half a minute later, both flash green twice. While a half writes or restarts, its lights may freeze or show other colors until it's running again.
 
 ## Put your layout back
 
-1. Plug in the way you usually do (see [Connect the cables](/start/connect-cables/)). Both halves type.
+1. Plug in the way you usually do (see [Connect the cables](/start/connect-cables/)).
 2. Open [keybard.svalboard.com](https://keybard.svalboard.com) and choose **Connect Keyboard**.
+   - If Keybard asks you to **Set which half is which**, choose the half that is plugged into your computer. The halves restart.
 3. Choose **Import Layout** and pick the `.svil` (or the `.vil` from Vial). Read the review, then apply it.
 4. Coming from Vial: set DPI, scrolling, automouse and layer colors again, and check your mod-taps: Chordal Hold replaces Achordion. Then choose **Export Layout** and keep the new `.svil`. For everything else that changes from Vial, see [Moving from Vial](/firmware/#moving-from-vial).
 
@@ -59,8 +62,8 @@ If no **RPI-RP2** drive opens, or a half doesn't show up, look at the cables fir
 
 ## If a half doesn't type
 
-- **A half stays a drive named RPI-RP2**: drag its file onto that drive again.
-- **Neither half types**: a half may have the other half's file. Install `svalboard_sval_right_<release>.uf2` on the right half and `svalboard_sval_left_<release>.uf2` on the left half again, as above.
+- **A half stays a drive named RPI-RP2**: drag the file onto that drive again.
+- **Neither half types**: the halves may not know which side each one is. Connect in Keybard. When it asks you to **Set which half is which**, choose the half that is plugged into your computer.
 - **A half blinks red, about once a second**: the install didn't finish. The red stops by itself after 30 seconds. Check the cables, then install both halves again.
 
 Still stuck? Open a ticket in #customer-service on the [Svalboard Discord](https://www.svalboard.com/discord).
