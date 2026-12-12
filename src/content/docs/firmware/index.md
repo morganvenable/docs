@@ -7,7 +7,7 @@ description: "Flash, recover and get to know Svalboard QMK firmware."
 
 Both firmwares install the same way: copy a `.uf2` file onto the board.
 
-To install Svalboard QMK by hand, from any firmware including Vial, follow [Install firmware by hand](/firmware/update/): one half at a time, each with its own file. After that, Keybard installs updates for you (see [Update your firmware from Keybard](/keybard/update-firmware/)).
+To install Svalboard QMK by hand, from any firmware including Vial, follow [Install firmware by hand](/firmware/update/): one half at a time, with the same file on both. After that, Keybard installs updates for you (see [Update your firmware from Keybard](/keybard/update-firmware/)).
 
 **Installing resets your layout and settings to the defaults.** Save your layout first and put it back afterward, as the walkthrough shows.
 
@@ -49,14 +49,12 @@ To move your board over, see [Moving from Vial](/firmware/#moving-from-vial).
 
 Download from the [Svalboard QMK releases](https://github.com/svalboard/qmk/releases).
 
-A release has these files, each for every pointing module:
+Use these files. Each works with every pointing module:
 
 | File | What it is |
 | --- | --- |
-| `svalboard_sval_right_<release>.uf2` | The firmware for the right half, with the default layout. For installing by hand (see [Install firmware by hand](/firmware/update/)). |
-| `svalboard_sval_left_<release>.uf2` | The same for the left half. |
-| `svalboard_sval_<release>.uf2` | The same firmware for either half. Keybard installs this one. |
-| `svalboard_blank_<release>.uf2` | The firmware with no keys assigned, for testing keys, for either half. |
+| `svalboard_sval_<release>.uf2` | The firmware for both halves, with the default layout. Keybard installs this one. Use it to install by hand too (see [Install firmware by hand](/firmware/update/)). |
+| `svalboard_blank_<release>.uf2` | The firmware with no keys assigned, for testing keys, for both halves. |
 
 The `blank` files have no keys assigned. Builders use them to test keys without typing anything.
 
